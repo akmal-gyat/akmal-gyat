@@ -1,63 +1,60 @@
 <div align="center">
-
-# Hi, I'm Muhammad Wafa Akmal 👋
-
-**Informatics Student @ UPN "Veteran" Yogyakarta &nbsp;·&nbsp; Google Student Ambassador 2026**
-
-I build thoughtful prototypes across **AI/ML**, **IoT**, and **Full-stack Web Development** —<br>
-turning ideas into practical, clean, and user-focused software.
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=e6edf3)](https://www.linkedin.com/in/wafa-akmal-79317a30b)
-&nbsp;
-[![Email](https://img.shields.io/badge/muh.wafa.akmal%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=e6edf3)](mailto:muh.wafa.akmal@gmail.com)
-&nbsp;
-[![Instagram](https://img.shields.io/badge/%40akmal.faa__-161b22?style=flat-square&logo=instagram&logoColor=e6edf3)](https://www.instagram.com/akmal.faa_)
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:1e3a5f&height=170&section=header&text=Hi,%20I'm%20Muhammad%20Wafa%20Akmal&fontSize=40&fontColor=e2e8f0&fontAlignY=38&desc=AI%2FML,%20IoT%20%26%20Full-stack%20Developer&descSize=20&descAlignY=62&animation=fadeIn" alt="Header Banner" />
 </div>
 
 <br>
 
----
+I am an **Informatics Student at UPN "Veteran" Yogyakarta** and a **Google Student Ambassador 2026** with a strong interest in building practical prototypes across **AI/ML**, **IoT**, and **Full-stack Web Development**.
 
-### Tech Stack & Tools
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=e6edf3) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=e6edf3) ![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=e6edf3) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=e6edf3) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=e6edf3) ![HTML](https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=e6edf3) ![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=e6edf3) ![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square&logoColor=e6edf3) |
-| **Frontend & Backend** | ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=e6edf3) ![Vite](https://img.shields.io/badge/Vite-161b22?style=flat-square&logo=vite&logoColor=e6edf3) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=e6edf3) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=e6edf3) ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=e6edf3) ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=e6edf3) |
-| **IoT & Tools** | ![ESP32](https://img.shields.io/badge/ESP32-161b22?style=flat-square&logo=espressif&logoColor=e6edf3) ![Arduino](https://img.shields.io/badge/Arduino-161b22?style=flat-square&logo=arduino&logoColor=e6edf3) ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=e6edf3) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=e6edf3) ![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=e6edf3) ![Figma](https://img.shields.io/badge/Figma-161b22?style=flat-square&logo=figma&logoColor=e6edf3) |
+I enjoy turning ideas into clean, reliable, and user-focused applications — combining modern web technologies like React, Next.js, and FastAPI with hardware and embedded systems to solve real-world problems.
 
 <br>
 
----
-
-### Featured Projects
-
-| Project | Description | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **DekatDoc** | Prototipe telemedicine untuk skrining tanda vital (detak jantung & tekanan darah) berbasis kamera menggunakan rPPG/TOI. | `FastAPI` `React` `Vite` | [Repo / Demo](#) |
-| **BlindHire** | Prototipe platform rekrutmen berbasis skill yang menekankan objektivitas kompetensi kandidat. | `React` `Vite` `Tailwind CSS` | [Repo / Demo](#) |
-| **New Home (IoT)** | Sistem peringatan dini paparan UV dan hujan otomatis yang terintegrasi dengan atap pintar. | `ESP32` `GUVA-S12SD` `Python` | [Repo / Demo](#) |
-| **Service Track** | Aplikasi web pengingat perawatan kendaraan berkala & marketplace bengkel. | `React` `Vite` `TypeScript` | [Repo / Demo](#) |
-
-<br>
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akmal-gyat&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=8b949e&text_color=8b949e" alt="GitHub Stats" />
-  &nbsp;&nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akmal-gyat&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" alt="Top Languages" />
+<p align="left">
+  <a href="mailto:muh.wafa.akmal@gmail.com">
+    <img src="https://img.shields.io/badge/muh.wafa.akmal%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.instagram.com/akmal.faa_">
+    <img src="https://img.shields.io/badge/%40akmal.faa__-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.linkedin.com/in/wafa-akmal-79317a30b">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=akmal-gyat&style=flat-square&color=1e3a5f&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="https://github.com/akmal-gyat?tab=followers">
+    <img src="https://img.shields.io/github/followers/akmal-gyat?style=flat-square&color=0f172a&labelColor=1e3a5f&logo=github&logoColor=e2e8f0" alt="GitHub Followers" />
+  </a>
 </p>
 
 <br>
 
----
+### Core Tech Stacks
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,tailwind,fastapi&theme=dark" alt="Core Tech Stacks" />
+</p>
+
+### Other Tech Stacks
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,vite,mysql&theme=dark" alt="Other Tech Stacks" />
+</p>
+
+### IoT & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,git,github,vercel,figma&theme=dark" alt="IoT & Tools" />
+</p>
+
+<br>
+
+### GitHub Statistics
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=akmal-gyat&show_icons=true&bg_color=0f172a&border_color=1e3a5f&title_color=60a5fa&icon_color=38bdf8&text_color=cbd5e1&ring_color=38bdf8" alt="Muhammad Wafa Akmal's GitHub Stats" />
+  &nbsp;&nbsp;
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akmal-gyat&layout=compact&bg_color=0f172a&border_color=1e3a5f&title_color=60a5fa&text_color=cbd5e1" alt="Most Used Languages" />
+</p>
+
+<br>
 
 <div align="center">
-  <sub>Open to collaboration on AI/ML, IoT, and full-stack web projects — feel free to reach out via <a href="mailto:muh.wafa.akmal@gmail.com">email</a> or connect on <a href="https://www.linkedin.com/in/wafa-akmal-79317a30b">LinkedIn</a>.</sub>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:1e3a5f&height=120&section=footer" alt="Footer Banner" />
 </div>
