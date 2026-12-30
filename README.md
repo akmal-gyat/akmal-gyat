@@ -51,15 +51,9 @@ I enjoy turning ideas into clean, reliable, and user-focused applications — co
 ### GitHub Statistics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=akmal-gyat&show_icons=true&bg_color=0f172a&border_color=1e3a5f&title_color=60a5fa&icon_color=38bdf8&text_color=cbd5e1&ring_color=38bdf8" alt="Muhammad Wafa Akmal's GitHub Stats" />
+  <img height="185" src="https://raw.githubusercontent.com/akmal-gyat/akmal-gyat/main/assets/github-stats.svg" alt="Muhammad Wafa Akmal's GitHub Stats" />
   &nbsp;&nbsp;
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akmal-gyat&layout=compact&bg_color=0f172a&border_color=1e3a5f&title_color=60a5fa&text_color=cbd5e1" alt="Most Used Languages" />
-</p>
-
-### Activity Overview
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akmal-gyat&bg_color=0f172a&color=cbd5e1&line=38bdf8&point=60a5fa&area=true&area_color=1e3a5f&title_color=60a5fa&hide_border=false&border_color=1e3a5f" alt="Activity Overview" />
+  <img height="185" src="https://raw.githubusercontent.com/akmal-gyat/akmal-gyat/main/assets/top-langs.svg" alt="Most Used Languages" />
 </p>
 
 <br>
