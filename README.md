@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="./assets/header.gif" alt="Header Banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/akmal-gyat/akmal-gyat/main/assets/header.gif" alt="Header Banner" />
 
   <h1>Hi, I'm Muhammad Wafa Akmal</h1>
   <p><b>AI/ML, IoT &amp; Full-stack Developer</b></p>
@@ -33,12 +33,12 @@ I enjoy turning ideas into clean, reliable, and user-focused applications — co
 
 ### Core Tech Stacks
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,tailwind,fastapi&theme=dark" alt="Core Tech Stacks" />
+  <img src="https://skillicons.dev/icons?i=ts,py,js,rust,react,nextjs,tailwind,fastapi&theme=dark" alt="Core Tech Stacks" />
 </p>
 
 ### Other Tech Stacks
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,vite,mysql&theme=dark" alt="Other Tech Stacks" />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,cpp,c,php,html,css,vite,postgres,mysql&theme=dark" alt="Other Tech Stacks" />
 </p>
 
 ### IoT & Tools
@@ -54,6 +54,12 @@ I enjoy turning ideas into clean, reliable, and user-focused applications — co
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=akmal-gyat&show_icons=true&bg_color=0f172a&border_color=1e3a5f&title_color=60a5fa&icon_color=38bdf8&text_color=cbd5e1&ring_color=38bdf8" alt="Muhammad Wafa Akmal's GitHub Stats" />
   &nbsp;&nbsp;
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akmal-gyat&layout=compact&bg_color=0f172a&border_color=1e3a5f&title_color=60a5fa&text_color=cbd5e1" alt="Most Used Languages" />
+</p>
+
+### Activity Overview
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akmal-gyat&bg_color=0f172a&color=cbd5e1&line=38bdf8&point=60a5fa&area=true&area_color=1e3a5f&title_color=60a5fa&hide_border=false&border_color=1e3a5f" alt="Activity Overview" />
 </p>
 
 <br>
