@@ -58,6 +58,14 @@ I enjoy turning ideas into clean, reliable, and user-focused applications — co
 
 <br>
 
+### GitHub Streak & Trophies
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=akmal-gyat&theme=tokyonight&hide_border=true&background=090d16&ring=1e3a5f&fire=38bdf8&currStreakLabel=e2e8f0" alt="GitHub Streak" />
+</p>
+
+<br>
+
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:1e3a5f&height=120&section=footer" alt="Footer Banner" />
 </div>
