@@ -33,12 +33,12 @@ I enjoy turning ideas into clean, reliable, and user-focused applications — co
 
 ### Core Tech Stacks
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,py,js,rust,react,nextjs,tailwind,fastapi&theme=dark" alt="Core Tech Stacks" />
+  <img src="https://skillicons.dev/icons?i=ts,py,js,rust,cpp,php,java&theme=dark" alt="Core Tech Stacks" />
 </p>
 
 ### Other Tech Stacks
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,cpp,c,php,html,css,vite,postgres,mysql&theme=dark" alt="Other Tech Stacks" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,fastapi,kotlin,c,html,css,vite,postgres,mysql&theme=dark" alt="Other Tech Stacks" />
 </p>
 
 ### IoT & Tools
